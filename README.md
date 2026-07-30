@@ -21,6 +21,7 @@ cargo add panic-probe --features print-defmt
 cargo add embassy-executor --features platform-cortex-m,executor-thread,defmt
 cargo add embassy-rp --features rp235xa,critical-section-impl,time-driver,defmt,binary-info
 cargo add embassy-time --features defmt,defmt-timestamp-uptime
+cargo add embassy-futures
 ```
 
 ## Mise en place de la configuration

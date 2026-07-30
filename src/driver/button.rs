@@ -19,11 +19,11 @@ impl Button {
         match active_level {
             ActiveLevel::High => {
                 pull = Pull::Down;
-                pressed_level = Level::Low;
+                pressed_level = Level::High;
             }
             ActiveLevel::Low => {
                 pull = Pull::Up;
-                pressed_level = Level::High;
+                pressed_level = Level::Low;
             }
         };
 
